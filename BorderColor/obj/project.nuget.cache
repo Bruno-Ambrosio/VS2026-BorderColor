@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "r8W577Vlhvk=",
+  "success": true,
+  "projectFilePath": "C:\\Temas\\BorderColor\\BorderColor\\BorderColor.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\bruno\\.nuget\\packages\\microsoft.visualstudio.vsixcolorcompiler\\17.0.31709.430\\microsoft.visualstudio.vsixcolorcompiler.17.0.31709.430.nupkg.sha512"
+  ],
+  "logs": []
+}
