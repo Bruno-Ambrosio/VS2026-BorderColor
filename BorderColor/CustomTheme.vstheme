@@ -6,9 +6,66 @@
          FallbackId="{1ded0138-47ce-435e-84ef-9ec1f439b749}">
   </Theme>
 
-<Category Name="Shell" GUID="{73708ded-2d56-4aad-b8eb-73b20d3f4bff}">
-   <Color Name="AccentFillDefault">
-      <Background Type="CT_RAW" Source="FF525252" />
-   </Color>
-   </Category>
+  <Category Name="Shell" GUID="{73708ded-2d56-4aad-b8eb-73b20d3f4bff}">
+    <Color Name="AccentFillDefault">
+      <Background Type="CT_RAW" Source="FF666666" />
+    </Color>
+    <Color Name="AccentFillHover">
+      <Background Type="CT_RAW" Source="FF777777" />
+    </Color>
+    <Color Name="AccentFillPressed">
+      <Background Type="CT_RAW" Source="FF585858" />
+    </Color>
+    <Color Name="AccentFillSelected">
+      <Background Type="CT_RAW" Source="FF6E6E6E" />
+    </Color>
+    <Color Name="AccentBorder">
+      <Background Type="CT_RAW" Source="FF8A8A8A" />
+    </Color>
+    <Color Name="AccentText">
+      <Background Type="CT_RAW" Source="FFF7F7F7" />
+    </Color>
+    <Color Name="MainWindowActiveBorder">
+      <Background Type="CT_RAW" Source="FF8A8A8A" />
+    </Color>
+    <Color Name="MainWindowInactiveBorder">
+      <Background Type="CT_RAW" Source="FF5F5F5F" />
+    </Color>
+    <Color Name="FocusVisualBorder">
+      <Background Type="CT_RAW" Source="FF9A9A9A" />
+    </Color>
+    <Color Name="SearchControlFocusedBorder">
+      <Background Type="CT_RAW" Source="FF9A9A9A" />
+    </Color>
+    <Color Name="ListItemSelectedBorder">
+      <Background Type="CT_RAW" Source="FF8A8A8A" />
+    </Color>
+    <Color Name="TreeViewItemSelectedBorder">
+      <Background Type="CT_RAW" Source="FF8A8A8A" />
+    </Color>
+  </Category>
+
+  <Category Name="ShellInternal" GUID="{5af241b7-5627-4d12-bfb1-2b67d11127d7}">
+    <Color Name="EnvironmentBorder">
+      <Background Type="CT_RAW" Source="FF8A8A8A" />
+    </Color>
+    <Color Name="EnvironmentIndicator">
+      <Background Type="CT_RAW" Source="668A8A8A" />
+    </Color>
+    <Color Name="EnvironmentLogo">
+      <Background Type="CT_RAW" Source="FF8A8A8A" />
+    </Color>
+  </Category>
+
+  <Category Name="ThemedUtilityDialog" GUID="{e2961a72-48a5-4da7-8168-1fee490f78a7}">
+    <Color Name="WindowBorder">
+      <Background Type="CT_RAW" Source="FF8A8A8A" />
+    </Color>
+    <Color Name="WindowButtonDownBorder">
+      <Background Type="CT_RAW" Source="FF707070" />
+    </Color>
+    <Color Name="WindowButtonHoverBorder">
+      <Background Type="CT_RAW" Source="FF8A8A8A" />
+    </Color>
+  </Category>
 </Themes>
